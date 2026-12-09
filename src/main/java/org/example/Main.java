@@ -9,7 +9,7 @@ class Main {
     private static final int QUIZ_SCENE_ID = 5;
     private static final int DAKAH_SCENE_ID = 6;
     private static final int DEREE_SCENE_ID = 7;
-    private static final int TIME_LIMIT_SECONDS = 30;
+    private static final int TIME_LIMIT_SECONDS = 31;
     private static final String QUIZ_OPTIONS = "ABCD";
     private static final InputLine END_OF_INPUT = new InputLine("", 0);
 
